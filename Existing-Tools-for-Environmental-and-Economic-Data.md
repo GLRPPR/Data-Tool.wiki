@@ -39,7 +39,7 @@ The TRI Program tracks the management of toxic chemicals that may pose a threat 
 [https://edap.epa.gov/public/extensions/TRI_P2_Food_Manufacturing/TRI_P2_Food_Manufacturing.html](https://edap.epa.gov/public/extensions/TRI_P2_Food_Manufacturing/TRI_P2_Food_Manufacturing.html)  
 This QlikSense tool (covering food manufacturers only) combines TRI and GHG data, as well as demographic info.  It has more of a dashboard look to it, as one can select from (or toggle between) various subject areas and formats.  These include a facility map, source reduction activities, waste managed, releases, chemicals, data summary, GHGRP and TRI comparison, and a list of facilities. Links to U.S. EPA P2 data are available. Users can choose EPA regions or states of interest as well as years, specific chemicals, specific facilities, or subsectors of the food industry.  They can also choose the demographics they are interested in.
 
-## Fact sheets/Print Publications
+## Fact Sheets/Print Publications
 **Toxics Release Inventory (TRI) National Analysis**  
 [https://www.epa.gov/trinationalanalysis](https://www.epa.gov/trinationalanalysis)  
 Lots of examples of how to slice TRI data and combine it with other data sets.

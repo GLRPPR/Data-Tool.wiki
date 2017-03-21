@@ -35,6 +35,10 @@ Get an in-depth pollution report for your county, covering air, water, chemicals
 [http://graham.umich.edu/glaac/great-lakes-atlas](http://graham.umich.edu/glaac/great-lakes-atlas)  
 This interactive shows how the social and economic characteristics of the Great Lakes Region are impacted by regionally specific changes in climate. It was developed in partnership with the Great Lakes Adaptation Assessment for Cities at the University of Michigan.
 
+**Taking Stock Online Tools**  
+[http://www.cec.org/tools-and-resources/taking-stock/taking-stock-online-north-american-industrial-pollution](http://www.cec.org/tools-and-resources/taking-stock/taking-stock-online-north-american-industrial-pollution)  
+The Taking Stock Online tools allow you to explore information on pollution from industrial facilities across North America. Create summary charts, customized queries and download your results in a variety of formats, including kml files for viewing in Google Earth.
+
 **TRI Data and Tools**  
 [https://www.epa.gov/toxics-release-inventory-tri-program/tri-data-and-tools](https://www.epa.gov/toxics-release-inventory-tri-program/tri-data-and-tools)  
 The TRI Program tracks the management of toxic chemicals that may pose a threat to human health and the environment. Facilities in certain industry sectors report annually the volume of toxic chemicals managed as waste--recycled, treated or burned for energy recovery--as well as disposed of or otherwise released into the environment. This site links to emissions and pollution prevention data, as well as other tools.

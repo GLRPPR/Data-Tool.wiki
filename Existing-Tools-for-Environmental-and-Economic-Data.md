@@ -43,7 +43,7 @@ The Taking Stock Online tools allow you to explore information on pollution from
 [https://www.epa.gov/toxics-release-inventory-tri-program/tri-data-and-tools](https://www.epa.gov/toxics-release-inventory-tri-program/tri-data-and-tools)  
 The TRI Program tracks the management of toxic chemicals that may pose a threat to human health and the environment. Facilities in certain industry sectors report annually the volume of toxic chemicals managed as waste--recycled, treated or burned for energy recovery--as well as disposed of or otherwise released into the environment. This site links to emissions and pollution prevention data, as well as other tools.
 
-**TRI National Analysis Food Manufacturing data tool **  
+**TRI National Analysis Food Manufacturing data tool**  
 [https://edap.epa.gov/public/extensions/TRI_P2_Food_Manufacturing/TRI_P2_Food_Manufacturing.html](https://edap.epa.gov/public/extensions/TRI_P2_Food_Manufacturing/TRI_P2_Food_Manufacturing.html)  
 This QlikSense tool (covering food manufacturers only) combines TRI and GHG data, as well as demographic info.  It has more of a dashboard look to it, as one can select from (or toggle between) various subject areas and formats.  These include a facility map, source reduction activities, waste managed, releases, chemicals, data summary, GHGRP and TRI comparison, and a list of facilities. Links to U.S. EPA P2 data are available. Users can choose EPA regions or states of interest as well as years, specific chemicals, specific facilities, or subsectors of the food industry.  They can also choose the demographics they are interested in.
 

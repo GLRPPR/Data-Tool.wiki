@@ -3,7 +3,7 @@
 Use for TRI, Greenhouse Gas data
 
 **Enforcement and Compliance History Online (ECHO) Web Services**  
-[https://echo.epa.gov/tools/web-services](https://echo.epa.gov/tools/web-services]
+[https://echo.epa.gov/tools/web-services](https://echo.epa.gov/tools/web-services)  
 [https://echo.epa.gov/arcgis/rest/services/ECHO](https://echo.epa.gov/arcgis/rest/services/ECHO)
 
 **County Business Patterns API**  
